@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: #fff;
+}
+
+.container{
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.form{
+    width: 800px;
+    padding: 40px 20px;
+    background-color: rgb(57, 57, 57);
+    margin: 80px auto 20px auto;
+    text-align: center;
+    border-radius: 40px;
+}
+.form h1{
+    margin-bottom: 20px;
+}
+
+.form input {
+    width: 60%;
+    margin-bottom: 20px;
+    padding: 20px 10px;
+    border-radius: 20px;
+}
+
+.form button{
+    width: 50%;
+    padding: 10px;
+}
+
+.error{
+    color: red;
+}
